@@ -43,3 +43,93 @@ nav a {
     color: #f3f0ee;
     font-weight: bold;
 }
+
+
+.about {
+    background-color: rgb(255, 255, 255);
+    padding-left: 100px;
+    padding-top: 30px;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.about p {
+    font-size: 20px;
+    color: #5e5e5e;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-style: italic;
+    margin: 0px;
+}
+
+.stats {
+    margin-top: 30px;
+    list-style: none;
+    padding: 0;
+}
+
+.stats li {
+    display: inline-block;
+    margin-right: 20px;
+    font-size: 18px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode';
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    font-weight: bold;
+    color: #2d37c7;
+}
+
+main hr {
+    width: 80%;
+    margin: 20px 80px;
+}
+
+.contact {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    padding-left: 100px;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #2d37c7;
+}
+
+.contact p {
+    font-size: 15px;
+    color: #5e5e5e;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-style: italic;
+    margin: 15px;
+}
+
+
+.embeds {
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    gap: 100px;
+}
+
+.form-embed {
+    height: 240px;
+}
+
+.form-embed[src*="docs.google.com/forms"] {
+    width: 600px;
+    height: 500px;
+}
+
+.map-embed {
+    height: 200px;
+}
+
+.map-embed[src*="google.com/maps"] {
+    width: 600px;
+    height: 500px;
+}

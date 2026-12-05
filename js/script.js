@@ -17,7 +17,7 @@ function renderTeachers(teacherArray) {
 
         list.innerHTML += `
             <li>
-                <a href="${teacher.link}" target="_blank">
+                <a>
                     <img src="${teacher.image}">
                     <div>
                     <h2>${teacher.name}</h2>
